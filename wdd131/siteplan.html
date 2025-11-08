@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temple Album Site Plan</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/siteplan.css">
+</head>
+
+<body>
+    <header>
+        <h1>Temple Album Site Plan</h1>
+        <p><strong>Project:</strong> Temple Album</p>
+    </header>
+
+    <main>
+        <!-- Site Name -->
+        <section>
+            <h2>SacredGround.site</h2>
+            <p><strong>Temple Album</strong> — This name was chosen because the site focuses on presenting a collection
+                of temples with photos and details. It is clear, descriptive, and easy to remember.</p>
+        </section>
+
+        <!-- Site Purpose -->
+        <section>
+            <h2>Site Purpose</h2>
+            <p>The purpose of this site is to provide visitors with a gallery of The church of Jesus Christ of Latter-day Saints
+                temples worldwide, including historical details, dedication dates, and building sizes. It helps users learn about both older and
+                newer temples and explore them visually.</p>
+        </section>
+
+        <!-- Scenarios -->
+        <section>
+            <h2>Scenarios</h2>
+            <ul>
+                <li>Which temples were built before the year 1900?</li>
+                <li>What are the newest temples dedicated after 2000?</li>
+                <li>Which temples are the largest by square footage?</li>
+            </ul>
+        </section>
+
+        <!-- Color Schema -->
+        <section>
+            <h2>Color Schema</h2>
+            <p>Two primary colors will be used across the site:</p>
+            <ul>
+                <li><span class="color-swatch navy"></span> <strong>Navy Blue (#1E3A8A):</strong> Headings, navigation
+                    bar, and accents.</li>
+                <li><span class="color-swatch gray"></span> <strong>Light Gray (#F3F4F6):</strong> Page background, card
+                    backgrounds.</li>
+            </ul>
+        </section>
+
+        <!-- Typography -->
+        <section>
+            <h2>Typography</h2>
+            <p>The site will use the <strong>Poppins</strong> font family:</p>
+            <ul>
+                <li><strong>Headings:</strong> Poppins, weight 600 (bold)</li>
+                <li><strong>Body Text:</strong> Poppins, weight 400 (regular)</li>
+            </ul>
+        </section>
+
+        <!-- Wireframes -->
+        <section>
+            <h2>Wireframes</h2>
+            <p>Below are the planned layouts for mobile and desktop views of the Temple Album home page.</p>
+            <figure>
+                <img src="images/mobilewireframe.png" alt="Wireframe for mobile layout" loading="lazy">
+                <figcaption>Mobile Wireframe</figcaption>
+            </figure>
+            <figure>
+                <img src="images/desktopwireframe.png" alt="Wireframe for desktop layout" loading="lazy">
+                <figcaption>Desktop Wireframe</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Emmanuel Effiong | Site Plan</p>
+    </footer>
+
+    <script>
+        // Auto year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>

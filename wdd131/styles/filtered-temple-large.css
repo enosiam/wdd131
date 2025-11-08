@@ -1,0 +1,40 @@
+/* filtered-temple-large.css */
+
+@media (min-width: 768px) {
+
+    nav {
+        display: flex !important;
+        flex-direction: row;
+        justify-content: center;
+        gap: 1rem;
+        width: auto;
+        margin-top: 0;
+    }
+
+    #menuButton {
+        display: none;
+    }
+
+    .temple-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+    }
+
+    .temple-card {
+        padding: 1.5rem;
+        border-radius: 10px;
+    }
+
+    .temple-card h2 {
+        font-size: 1.6rem;
+    }
+
+    .temple-card p {
+        font-size: 1rem;
+    }
+
+    footer {
+        font-size: 1rem;
+        padding: 1.5rem;
+    }
+}
